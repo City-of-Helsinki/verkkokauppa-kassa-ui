@@ -102,10 +102,12 @@
   "invoice": {
     "businessId": "Y-tunnus",
     "ovtId": "OVT-tunnus",
+    "poNumber": "Ostotilausnumero / ostajan viite",
     "business-information": "Yritysasiakkaat: lasku",
     "business-general-information": "Yrityksen tai yhteisön tiedot",
     "business-address-information": "Osoitetiedot",
     "e-invoice-information": "Verkkolaskutustiedot",
+    "invoice-reference": "Laskutusviite",
     "cancel-button": "Peruuta",
     "form": {
       "fields": {
@@ -132,6 +134,10 @@
         "ovtId": {
           "label": "OVT-tunnus",
           "helper-text": "Kirjoita tähän halutessasi verkkolaskuosoite"
+        },
+        "poNumber": {
+          "label": "Ostotilausnumero / ostajan viite",
+          "helper-text": "Kirjoita tähän halutessasi ostotilausnumero / ostajan viite"
         }
       },
       "submit-button-next": "Seuraava",

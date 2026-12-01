@@ -40,6 +40,13 @@ const InvoiceDetailsRow: React.FC = () => {
               </td>
             </tr>
           )}
+          {invoice?.poNumber && (
+            <tr>
+              <td>
+                {t("invoice.poNumber")}: {invoice?.poNumber}
+              </td>
+            </tr>
+          )}
           </tbody>
         </table>
       </div>

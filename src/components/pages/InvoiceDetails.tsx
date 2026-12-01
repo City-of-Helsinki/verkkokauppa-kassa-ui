@@ -30,7 +30,8 @@ export const InvoiceDetails = () => {
     address: "",
     postcode: "",
     city: "",
-    ovtId: ""
+    ovtId: "",
+    poNumber: ""
   } as OrderInvoice;
 
   const {
@@ -39,7 +40,8 @@ export const InvoiceDetails = () => {
     address,
     postcode,
     city,
-    ovtId
+    ovtId,
+    poNumber,
   } = invoice || initialInvoiceData;
 
   const history = useHistory();
@@ -66,6 +68,7 @@ export const InvoiceDetails = () => {
               postcode,
               city,
               ovtId,
+              poNumber,
             } }
             validate={ (values) => {
               const errors: any = {};
@@ -117,6 +120,12 @@ export const InvoiceDetails = () => {
                 errors.ovtId = t("error.constraint.ovtId.valid");
               }
 
+              if (values.poNumber !== undefined && values.poNumber !== "" && values.poNumber.length > 40) {
+                errors.poNumber = t("common.validation.maxlength", {
+                  maxLength: 40,
+                });
+              }
+
               return errors;
             } }
             onSubmit={ async (values, { setSubmitting }) => {
@@ -132,6 +141,7 @@ export const InvoiceDetails = () => {
                     postcode: values.postcode,
                     city: values.city,
                     ovtId: values.ovtId,
+                    poNumber: values.poNumber,
                   }
                 } as CreateOrderInvoice)
                 // If creation was successful
@@ -230,6 +240,21 @@ export const InvoiceDetails = () => {
                     errorText={
                       errors.ovtId && touched.ovtId ? errors.ovtId : undefined
                     }
+                  />
+
+                  <hr/>
+                  <h2>{ t("invoice.invoice-reference") }</h2>
+                  <Field
+                      as={ TextInput }
+                      id="poNumber"
+                      type="text"
+                      name="poNumber"
+                      label={ t("invoice.form.fields.poNumber.label") }
+                      className="checkout-input"
+                      helperText={ t("invoice.form.fields.poNumber.helper-text") }
+                      errorText={
+                        errors.poNumber && touched.poNumber ? errors.poNumber : undefined
+                      }
                   />
                 </div>
 

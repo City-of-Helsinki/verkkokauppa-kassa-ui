@@ -12,7 +12,8 @@ const mockInvoice = {
   address: "123 Test St",
   postcode: "1000",
   city: "Test City",
-  ovtId: "OVT-123456"
+  ovtId: "OVT-123456",
+  poNumber: "112233"
 } as OrderInvoice;
 
 const mockContextValue = {
@@ -39,6 +40,7 @@ describe("InvoiceDetailsRow Component", () => {
     expect(screen.getByText(`1000 Test City`)).toBeInTheDocument();
     expect(screen.getByText((content) => content.includes("123456789"))).toBeInTheDocument();
     expect(screen.getByText((content) => content.includes("OVT-123456"))).toBeInTheDocument();
+    expect(screen.getByText((content) => content.includes("112233"))).toBeInTheDocument();
   });
 
   test("does not render component if no invoice is provided", () => {

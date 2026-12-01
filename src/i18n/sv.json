@@ -102,10 +102,12 @@
   "invoice": {
     "businessId": "FO-nummer",
     "ovtId": "OVT-kod",
+    "poNumber": "Inköpsordernummer / beställarens referens",
     "business-information": "Företagskunder: faktura",
     "business-general-information": "Företags- eller samhällsinformation",
     "business-address-information": "Adressinformation",
     "e-invoice-information": "Mata in faktureringsuppgifter",
+    "invoice-reference": "Fakturareferens",
     "cancel-button": "Avbryt",
     "form": {
       "fields": {
@@ -132,6 +134,10 @@
         "ovtId": {
           "label": "EDI-kod",
           "helper-text": "Ange e-fakturaadressen här om du vill"
+        },
+        "poNumber": {
+          "label": "Inköpsordernummer / beställarens referens",
+          "helper-text": "Ange inköpsordernummer eller beställarens referens (valfritt)"
         }
       },
       "submit-button-next": "Bekräfta beställningen"

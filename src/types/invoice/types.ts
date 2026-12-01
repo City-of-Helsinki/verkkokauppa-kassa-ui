@@ -6,4 +6,5 @@ export interface OrderInvoice {
   postcode: string
   city: string
   ovtId?: string
+  poNumber?: string
 }

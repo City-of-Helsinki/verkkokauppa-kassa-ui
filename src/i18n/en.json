@@ -98,10 +98,12 @@
   "invoice": {
     "businessId": "Business ID",
     "ovtId": "OVT code",
+    "poNumber": "Purchase order number / buyer reference",
     "business-information": "Business customers: invoice",
     "business-general-information": "Company or community information",
     "business-address-information": "Address information",
     "e-invoice-information": "Online billing information",
+    "invoice-reference": "Invoice reference",
     "cancel-button": "Cancel",
     "form": {
       "fields": {
@@ -128,6 +130,10 @@
         "ovtId": {
           "label": "EDI code",
           "helper-text": "Enter the e-invoice address here, if you wish"
+        },
+        "poNumber": {
+          "label": "Purchase order number / buyer reference",
+          "helper-text": "Enter a purchase order number or buyer reference (optional)"
         }
       },
       "submit-button-next": "Confirm order"
