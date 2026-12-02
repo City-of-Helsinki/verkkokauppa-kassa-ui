@@ -156,7 +156,8 @@ export const AppContext = createContext<ContextProps>({
     address: "",
     postcode: "",
     city: "",
-    ovtId: ""
+    ovtId: "",
+    poNumber: "",
   },
   paymentMethod: {
     name: "",
@@ -294,7 +295,8 @@ const AppContextProvider: FunctionComponent = (props) => {
     address: "",
     postcode: "",
     city: "",
-    ovtId: ""
+    ovtId: "",
+    poNumber: ""
   });
 
   const [ paymentMethod, setPaymentMethod ] = useState<PaymentMethod>({
