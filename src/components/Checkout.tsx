@@ -20,6 +20,7 @@ import Login from "./pages/Login";
 import InvoiceDetails from "./pages/InvoiceDetails";
 import { AppContext } from "../context/Appcontext";
 import { isInvoiceOrder } from "../services/OrderService";
+import SubscriptionSuccess from "./pages/SubscriptionSuccess";
 
 export const Checkout = () => {
   const { t } = useTranslation();
@@ -102,6 +103,18 @@ export const Checkout = () => {
           <Success />
         </StepContainer>
       </Route>
+
+    <Route path="/:id/subscription-created">
+        <StepContainer
+            statusLabel={t("steps.step-four-invoice")}
+            activeStep={5}
+            steps={4}
+            pageTitle={t("common.page-title-receipt")}
+        >
+            <SubscriptionSuccess />
+        </StepContainer>
+    </Route>
+
       <Route path="/:id/receipt">
         <StepContainer
           statusLabel={t("steps.step-four")}

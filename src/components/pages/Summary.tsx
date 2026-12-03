@@ -79,7 +79,7 @@ function Summary() {
             <Formik
               initialValues={{ acceptTerms: false }}
               onSubmit={async () => {
-                if (type === OrderType.SUBSCRIPTION.toString()) {
+                if (type === OrderType.SUBSCRIPTION.toString() && !invoice) {
                   await redirectToPaytrailCardForm(orderId);
                 } else {
                   await handleProceedToPayment();

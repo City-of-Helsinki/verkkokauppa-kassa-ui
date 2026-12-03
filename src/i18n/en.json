@@ -180,6 +180,10 @@
       "label": "Receipt sent",
       "description": "We’ve sent an order confirmation to the email address you provided, {{email}}. It may take a few minutes to arrive. If needed, please also check your spam or junk folder."
     },
+    "subscription-notification": {
+      "label": "Subscription agreement sent",
+      "description": "We sent the subscription agreement to the email address you provided: {{email}}. It may take a few minutes for the email to arrive. Please also check your spam folder if necessary."
+    },
     "proceed-to-service": "Continue to the service",
     "merchant-information": "Vendor details",
     "payment": {

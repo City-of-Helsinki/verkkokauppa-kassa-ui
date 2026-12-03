@@ -190,6 +190,10 @@
       "label": "Kvittot har skickats",
       "description": "Vi har skickat en beställningsbekräftelse till e-postadressen du angav, {{email}}. Det kan ta några minuter innan den kommer fram. Kontrollera vid behov även din skräppost."
     },
+    "subscription-notification": {
+      "label": "Prenumerationsavtal skickat",
+      "description": "Vi har skickat prenumerationsavtalet till den e-postadress du angav: {{email}}. Det kan ta några minuter innan e-postmeddelandet kommer fram. Kontrollera även skräppostmappen vid behov."
+    },
     "proceed-to-service": "Fortsätt till tjänsten",
     "merchant-information": "Säljarens uppgifter",
     "payment": {

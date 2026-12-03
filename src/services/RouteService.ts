@@ -50,3 +50,10 @@ export const redirectToLoggedInSuccessPageIfAuthenticated = (history: any, order
     history.push(`/profile/${ orderId }/success`);
   }
 };
+
+export const redirectToLoggedInSubscriptionSuccessPageIfAuthenticated = (history: any, orderId: string, language: string) => {
+
+  if (authService.isAuthenticated()) {
+    history.push(`/profile/${ orderId }/subscription-created`);
+  }
+};

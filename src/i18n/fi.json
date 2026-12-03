@@ -191,6 +191,10 @@
       "label": "Kuitti lähetetty",
       "description": "Lähetimme tilausvahvistuksen antamaasi sähköpostiosoitteeseen {{email}}. Vahvistuksen saapumisessa voi olla muutaman minuutin viive. Tarkistathan tarvittaessa myös roskapostikansiosi."
     },
+    "subscription-notification": {
+      "label": "Tilaussopimus lähetetty",
+      "description": "Lähetimme tilaussopimuksen antamaasi sähköpostiosoitteeseen {{email}}. Sähköpostin saapumisessa voi olla muutaman minuutin viive. Tarkistathan tarvittaessa myös roskapostikansiosi."
+    },
     "proceed-to-service": "Jatka palveluun",
     "merchant-information": "Myyjän tiedot",
     "invoice-information": "Laskutustiedot",
